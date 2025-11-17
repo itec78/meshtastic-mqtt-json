@@ -5,7 +5,7 @@ Decode Meshtastic packets on MQTT, encrypted and from all topics, and publish js
 Clone this repo and then add this to your `docker-compose.yml` file:
 
 ```yaml
-  meshtastic2traccar:
+  meshtastic-mqtt-json:
     build: ./meshtastic-mqtt-json
     container_name: meshtastic-mqtt-json
     environment:
