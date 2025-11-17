@@ -1,0 +1,4 @@
+meshtastic
+protobuf
+paho-mqtt
+cryptography
